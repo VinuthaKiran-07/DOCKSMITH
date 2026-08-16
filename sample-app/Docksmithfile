@@ -1,0 +1,6 @@
+FROM alpine:3.18
+WORKDIR /app
+COPY . /app
+ENV MESSAGE=Hello
+ENV APP_NAME=Docksmith
+CMD ["sh", "/app/main.sh"]
