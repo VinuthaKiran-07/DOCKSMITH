@@ -19,7 +19,7 @@ Docksmith implements three core components:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/sankalphs/DOCKSMITH.git
+   git clone https://github.com/vinuthakiran/DOCKSMITH.git
    cd DOCKSMITH
    ```
 
